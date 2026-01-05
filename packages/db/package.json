@@ -26,9 +26,9 @@
 		"typescript": "^5"
 	},
 	"dependencies": {
-		"mongoose": "^8.14.0",
-		"ioredis": "^5.4.2",
+		"mongoose": "^8.21.0",
+		"ioredis": "^5.9.0",
 		"dotenv": "^17.2.2",
-		"zod": "^4.1.11"
+		"zod": "^4.3.5"
 	}
 }
